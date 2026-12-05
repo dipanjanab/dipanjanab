@@ -1,29 +1,52 @@
-**Hey, I'm Dipanjana** 👋
+# Dipanjana Bhattacharyya
 
-Curious Mind. AI Builder. Lifelong Learner.
+**AI Builder | Curious Technologist | Lifelong Learner**
 
-I’m fascinated by the possibilities of Artificial Intelligence and how it can reshape the way we think, build, solve problems, and interact with the world.
-I'm on a continuous journey of exploring, experimenting, and building with AI — from understanding the fundamentals of machine learning to exploring LLMs, intelligent agents, and next-generation AI systems.
+I am a technology and data professional exploring the evolving world of Artificial Intelligence. I enjoy understanding how things work, experimenting with new ideas, and turning concepts into practical solutions.
 
-I believe the future belongs to people who never stop questioning, learning, and creating.
-**My ambition? To grow into an AI leader who doesn't just use emerging technologies but helps shape what comes next.**
+My journey spans data analytics, machine learning, Generative AI, and intelligent systems. I am particularly interested in building AI applications, exploring emerging research, and understanding the engineering behind modern AI.
 
+I believe learning is a continuous process, and I am here to explore, build, experiment, and grow.
 
-🛠️ **My Technology Stack**
-Languages: Python, TypeScript, JavaScript, SQL
-AI and data: PyTorch, LangGraph, LangChain, PySpark, Databricks
-Applications: FastAPI, PostgreSQL
+[LinkedIn](https://www.linkedin.com/in/dipanjana-bhattacharyya/) · [GitHub](https://github.com/dipanjanab)
 
-I'm particularly interested in understanding how intelligent systems work under the hood — not just what they can do.
+---
 
-**Selected work**
+## Selected Work
 
-🧠 Brainwave Bot – Conversational Analytics
+- **[Brainwave Bot](https://github.com/dipanjanab/brainwave-bot-demo)** — Exploring conversational analytics using LLMs, SQL, business context, and orchestration.
+- **AI Project 02** — Coming soon.
+- **AI Project 03** — Coming soon.
+- **AI Research & Experiments** — Coming soon.
 
-Exploring how LLMs, SQL, business context, and orchestration can come together to make data accessible through natural language.
+---
 
-Explore the repository →
+## Technologies I've Worked With
 
-**More Experiments & Projects**
+- **Languages:** Python, SQL
+- **AI & Machine Learning:** Machine Learning, Generative AI, LLMs, RAG
+- **AI Frameworks:** LangChain, LangGraph
+- **Data:** Power BI, Tableau, Pandas
+- **Cloud:** Azure, Google Cloud, AWS
+- **Development:** FastAPI, Git, GitHub
 
-🚧 AI Project 02 — Coming soon
+---
+
+## Currently Exploring
+
+- LLM architecture and model training
+- AI agents and multi-agent systems
+- Retrieval-Augmented Generation and vector databases
+- Model evaluation and optimization
+- AI systems engineering and deployment
+- Frontier AI research and emerging technologies
+
+---
+
+## Beyond the Code
+
+I am fascinated by the possibilities of AI and the people building the future of intelligence.
+
+My long-term ambition is to contribute to frontier AI innovation, grow into an AI leader, and work alongside exceptional researchers and engineers at organisations such as OpenAI and World Labs.
+
+**Curiosity drives me. Building teaches me. Continuous learning moves me forward.**
