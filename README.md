@@ -23,12 +23,31 @@ I believe learning is a continuous process, and I am here to explore, build, exp
 
 ## Technologies I've Worked With
 
-- **Languages:** Python, SQL
-- **AI & Machine Learning:** Machine Learning, Generative AI, LLMs, RAG
-- **AI Frameworks:** LangChain, LangGraph
-- **Data:** Power BI, Tableau, Pandas
-- **Cloud:** Azure, Google Cloud, AWS
-- **Development:** FastAPI, Git, GitHub
+### Programming & Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,git,github,vscode,fastapi&theme=dark" />
+</p>
+
+### AI & Machine Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+</p>
+
+### Cloud & Data
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=azure,gcp,aws,mysql,postgres&theme=dark" />
+</p>
+
+### Analytics
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+</p>
 
 ---
 
