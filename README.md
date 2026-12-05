@@ -26,7 +26,7 @@ I believe learning is a continuous process, and I am here to explore, build, exp
 ### Programming & Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,git,github,vscode,fastapi&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,js,git,github,vscode,fastapi&theme=dark" />
 </p>
 
 ### AI & Machine Learning
