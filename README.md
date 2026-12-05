@@ -1,4 +1,4 @@
-Hey, I'm Dipanjana 👋
+###Hey, I'm Dipanjana 👋
 
 Curious Mind. AI Builder. Lifelong Learner.
 
@@ -9,14 +9,14 @@ I believe the future belongs to people who never stop questioning, learning, and
 ##My ambition? To grow into an AI leader who doesn't just use emerging technologies but helps shape what comes next.
 
 
-🛠️ My Technology Stack
+###🛠️ My Technology Stack
 Languages: Python, TypeScript, JavaScript, SQL
 AI and data: PyTorch, LangGraph, LangChain, PySpark, Databricks
 Applications: FastAPI, PostgreSQL
 
 I'm particularly interested in understanding how intelligent systems work under the hood — not just what they can do.
 
-Selected work
+###Selected work
 
 🧠 Brainwave Bot – Conversational Analytics
 
