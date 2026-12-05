@@ -4,7 +4,7 @@
 
 I am a technology and data professional exploring the evolving world of Artificial Intelligence. I enjoy understanding how things work, experimenting with new ideas, and turning concepts into practical solutions.
 
-My journey spans data analytics, machine learning, Generative AI, and intelligent systems. I am particularly interested in building AI applications, exploring emerging research, and understanding the engineering behind modern AI.
+My journey spans machine learning, Generative AI, and intelligent systems. I am particularly interested in building AI applications, exploring emerging research, and understanding the engineering behind modern AI.
 
 I believe learning is a continuous process, and I am here to explore, build, experiment, and grow.
 
